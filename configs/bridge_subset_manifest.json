@@ -1,0 +1,2552 @@
+{
+  "source": {
+    "dataset": "IPEC-COMMUNITY/bridge_orig_lerobot",
+    "base_dataset": "BridgeData V2 (WidowX, 5 Hz, LeRobot v2.0 conversion)",
+    "revision": "main@0af471b288fa12ffc155360778ceb8e21585235f"
+  },
+  "selection": {
+    "seed": 20261024,
+    "min_len": 20,
+    "max_len": 200,
+    "per_task_cap": 6,
+    "tiers": {
+      "T1": [
+        "put_spoon_on_cloth",
+        "spoon_with_cloth"
+      ],
+      "T2": [
+        "in_basket",
+        "eggplant",
+        "put_into_container",
+        "basket_any"
+      ],
+      "T3": [
+        "exact_put_carrot_on_plate",
+        "carrot_on_plate",
+        "carrot_any"
+      ],
+      "T4": [
+        "exact_green_on_yellow_block",
+        "block_on_top",
+        "stack_word",
+        "cube_block_any"
+      ]
+    },
+    "note": "4 tasks x 100 episodes, evenly split across the four group members."
+  },
+  "stats": {
+    "T1": {
+      "requested": 100,
+      "selected": 100,
+      "distinct_tasks": 100,
+      "len_mean": 35.0,
+      "tiers": [
+        {
+          "tier": "put_spoon_on_cloth",
+          "available": 130,
+          "needed": 100,
+          "taken": 100
+        },
+        {
+          "tier": "spoon_with_cloth",
+          "available": 336,
+          "needed": 0
+        }
+      ]
+    },
+    "T2": {
+      "requested": 100,
+      "selected": 100,
+      "distinct_tasks": 78,
+      "len_mean": 38.1,
+      "tiers": [
+        {
+          "tier": "in_basket",
+          "available": 81,
+          "needed": 100,
+          "taken": 81
+        },
+        {
+          "tier": "eggplant",
+          "available": 320,
+          "needed": 19,
+          "taken": 19
+        },
+        {
+          "tier": "put_into_container",
+          "available": 3295,
+          "needed": 0
+        },
+        {
+          "tier": "basket_any",
+          "available": 461,
+          "needed": 0
+        }
+      ]
+    },
+    "T3": {
+      "requested": 100,
+      "selected": 100,
+      "distinct_tasks": 1,
+      "len_mean": 30.3,
+      "tiers": [
+        {
+          "tier": "exact_put_carrot_on_plate",
+          "available": 281,
+          "needed": 100,
+          "taken": 100
+        },
+        {
+          "tier": "carrot_on_plate",
+          "available": 400,
+          "needed": 0
+        },
+        {
+          "tier": "carrot_any",
+          "available": 809,
+          "needed": 0
+        }
+      ]
+    },
+    "T4": {
+      "requested": 100,
+      "selected": 100,
+      "distinct_tasks": 91,
+      "len_mean": 42.8,
+      "tiers": [
+        {
+          "tier": "exact_green_on_yellow_block",
+          "available": 10,
+          "needed": 100,
+          "taken": 10
+        },
+        {
+          "tier": "block_on_top",
+          "available": 764,
+          "needed": 90,
+          "taken": 90
+        },
+        {
+          "tier": "stack_word",
+          "available": 11,
+          "needed": 0
+        },
+        {
+          "tier": "cube_block_any",
+          "available": 1418,
+          "needed": 0
+        }
+      ]
+    }
+  },
+  "episodes": {
+    "T1": [
+      {
+        "family": "T1",
+        "episode_index": 30381,
+        "task": "put the spoon on top of the purple towel.",
+        "length": 29
+      },
+      {
+        "family": "T1",
+        "episode_index": 26796,
+        "task": "pick up the blue spoon and place it on the left of the blue cloth",
+        "length": 28
+      },
+      {
+        "family": "T1",
+        "episode_index": 12470,
+        "task": "place the blue spoon on top of the orange cloth",
+        "length": 41
+      },
+      {
+        "family": "T1",
+        "episode_index": 23683,
+        "task": "put the blue spoon on the top of the green cloth",
+        "length": 28
+      },
+      {
+        "family": "T1",
+        "episode_index": 35100,
+        "task": "put the spoon on the cloth.",
+        "length": 46
+      },
+      {
+        "family": "T1",
+        "episode_index": 31148,
+        "task": "pick the spoon up off the blue cloth and place it to the right of the metal pot, on the table.",
+        "length": 26
+      },
+      {
+        "family": "T1",
+        "episode_index": 39690,
+        "task": "took the blue spoon and put it on the orange towel",
+        "length": 32
+      },
+      {
+        "family": "T1",
+        "episode_index": 45997,
+        "task": "pick red spoon and place it on the yellow cloth",
+        "length": 30
+      },
+      {
+        "family": "T1",
+        "episode_index": 17468,
+        "task": "place the spoon on the purple towel.",
+        "length": 39
+      },
+      {
+        "family": "T1",
+        "episode_index": 2244,
+        "task": "place the spoon on top of the blue cloth",
+        "length": 30
+      },
+      {
+        "family": "T1",
+        "episode_index": 49312,
+        "task": "pick up the blue spoon and place it on the orange cloth",
+        "length": 21
+      },
+      {
+        "family": "T1",
+        "episode_index": 30850,
+        "task": "take the red spoon and place it on the black towel",
+        "length": 43
+      },
+      {
+        "family": "T1",
+        "episode_index": 6346,
+        "task": "pick up the blue spoon and place it on the green cloth",
+        "length": 46
+      },
+      {
+        "family": "T1",
+        "episode_index": 36381,
+        "task": "put the blue spoon on the green cloth at the upper left side of the burner",
+        "length": 41
+      },
+      {
+        "family": "T1",
+        "episode_index": 24495,
+        "task": "put the blue spoon on the cloth",
+        "length": 31
+      },
+      {
+        "family": "T1",
+        "episode_index": 17232,
+        "task": "put the blue spoon on the red cloth",
+        "length": 38
+      },
+      {
+        "family": "T1",
+        "episode_index": 2200,
+        "task": "put the spoon on the blue cloth",
+        "length": 31
+      },
+      {
+        "family": "T1",
+        "episode_index": 10168,
+        "task": "put the red spoon on the yellow cloth",
+        "length": 28
+      },
+      {
+        "family": "T1",
+        "episode_index": 12809,
+        "task": "pick up the spoon and put on the green towel",
+        "length": 31
+      },
+      {
+        "family": "T1",
+        "episode_index": 34831,
+        "task": "place the red spoon on the green cloth in the table.",
+        "length": 46
+      },
+      {
+        "family": "T1",
+        "episode_index": 41728,
+        "task": "pick up the red spoon and place it on the right of the blue cloth behind the green bell pepper",
+        "length": 42
+      },
+      {
+        "family": "T1",
+        "episode_index": 32612,
+        "task": "place the spoon to the left of the pot on the towel",
+        "length": 37
+      },
+      {
+        "family": "T1",
+        "episode_index": 35915,
+        "task": "pick up the red spoon and place it on the right of the orange cloth",
+        "length": 45
+      },
+      {
+        "family": "T1",
+        "episode_index": 32412,
+        "task": "place the blue spoon on top of the orange towel",
+        "length": 44
+      },
+      {
+        "family": "T1",
+        "episode_index": 5860,
+        "task": "take the red spoon and put it on the yellow cloth.",
+        "length": 46
+      },
+      {
+        "family": "T1",
+        "episode_index": 20774,
+        "task": "put spoon on top of the cloth",
+        "length": 26
+      },
+      {
+        "family": "T1",
+        "episode_index": 3655,
+        "task": "pick up the blue spoon and place it on the blue cloth",
+        "length": 34
+      },
+      {
+        "family": "T1",
+        "episode_index": 9517,
+        "task": "put blue spoon on the orange cloth",
+        "length": 38
+      },
+      {
+        "family": "T1",
+        "episode_index": 26253,
+        "task": "take blue spoon and put it on top of the blue cloth",
+        "length": 40
+      },
+      {
+        "family": "T1",
+        "episode_index": 8378,
+        "task": "place the spoon on top of the towel",
+        "length": 24
+      },
+      {
+        "family": "T1",
+        "episode_index": 10685,
+        "task": "put red spoon on top of blue cloth",
+        "length": 25
+      },
+      {
+        "family": "T1",
+        "episode_index": 12865,
+        "task": "place the spoon on the blue towel",
+        "length": 32
+      },
+      {
+        "family": "T1",
+        "episode_index": 18390,
+        "task": "place the red spoon on top of the yellow towel",
+        "length": 46
+      },
+      {
+        "family": "T1",
+        "episode_index": 3933,
+        "task": "place the red spoon on the left side of the cloth",
+        "length": 31
+      },
+      {
+        "family": "T1",
+        "episode_index": 21145,
+        "task": "pick up the red spoon and place it on the purple cloth",
+        "length": 37
+      },
+      {
+        "family": "T1",
+        "episode_index": 25156,
+        "task": "put the spoon on the towel.",
+        "length": 26
+      },
+      {
+        "family": "T1",
+        "episode_index": 33652,
+        "task": "place the pot in front of the spoon on the green towel",
+        "length": 40
+      },
+      {
+        "family": "T1",
+        "episode_index": 47554,
+        "task": "place the spoon on the blue cloth.",
+        "length": 35
+      },
+      {
+        "family": "T1",
+        "episode_index": 12423,
+        "task": "pick up the blue spoon and put it on above the green cloth",
+        "length": 35
+      },
+      {
+        "family": "T1",
+        "episode_index": 22493,
+        "task": "place the spoon on the towel.",
+        "length": 22
+      },
+      {
+        "family": "T1",
+        "episode_index": 14512,
+        "task": "put the blue and grey spoon on the yelllow cloth",
+        "length": 46
+      },
+      {
+        "family": "T1",
+        "episode_index": 47226,
+        "task": "put the spoon on the purple cloth",
+        "length": 46
+      },
+      {
+        "family": "T1",
+        "episode_index": 171,
+        "task": "pick up blue spoon and place on right side of towel",
+        "length": 39
+      },
+      {
+        "family": "T1",
+        "episode_index": 8138,
+        "task": "put the spoon on top of the orange towel",
+        "length": 26
+      },
+      {
+        "family": "T1",
+        "episode_index": 42858,
+        "task": "move the yellow spoon and place it on the orange towel",
+        "length": 38
+      },
+      {
+        "family": "T1",
+        "episode_index": 39795,
+        "task": "place the red spoon on the green cloth.",
+        "length": 46
+      },
+      {
+        "family": "T1",
+        "episode_index": 31460,
+        "task": "put the spoon on the dish towel",
+        "length": 37
+      },
+      {
+        "family": "T1",
+        "episode_index": 36936,
+        "task": "put blue spoon on top of green cloth",
+        "length": 27
+      },
+      {
+        "family": "T1",
+        "episode_index": 35433,
+        "task": "place the red spoon on top of the orange towel",
+        "length": 42
+      },
+      {
+        "family": "T1",
+        "episode_index": 1045,
+        "task": "pick up the blue spoon and place it on the right of the orange cloth",
+        "length": 44
+      },
+      {
+        "family": "T1",
+        "episode_index": 46996,
+        "task": "place the spoon on the orange towel",
+        "length": 32
+      },
+      {
+        "family": "T1",
+        "episode_index": 29046,
+        "task": "place blue spoon on the blue cloth",
+        "length": 40
+      },
+      {
+        "family": "T1",
+        "episode_index": 32335,
+        "task": "put the blue spoon on the orange cloth",
+        "length": 26
+      },
+      {
+        "family": "T1",
+        "episode_index": 23160,
+        "task": "put the spoon on the left side of the yellow cloth.",
+        "length": 38
+      },
+      {
+        "family": "T1",
+        "episode_index": 47496,
+        "task": "put the green spoon on top of the blue cloth",
+        "length": 60
+      },
+      {
+        "family": "T1",
+        "episode_index": 33177,
+        "task": "place the spoon on the orange cloth.",
+        "length": 46
+      },
+      {
+        "family": "T1",
+        "episode_index": 14315,
+        "task": "remove the blue spoon on the purple cloth and put it to the center of the table",
+        "length": 27
+      },
+      {
+        "family": "T1",
+        "episode_index": 34234,
+        "task": "place the spoon on the blue cloth",
+        "length": 29
+      },
+      {
+        "family": "T1",
+        "episode_index": 30818,
+        "task": "put the spoon on the green cloth.",
+        "length": 34
+      },
+      {
+        "family": "T1",
+        "episode_index": 12062,
+        "task": "place the red spoon on top of the purple towel",
+        "length": 29
+      },
+      {
+        "family": "T1",
+        "episode_index": 49359,
+        "task": "place the blue spoon on top of the blue towel",
+        "length": 36
+      },
+      {
+        "family": "T1",
+        "episode_index": 26099,
+        "task": "place the blue spoon on the blue cloth",
+        "length": 26
+      },
+      {
+        "family": "T1",
+        "episode_index": 38404,
+        "task": "pick the red spoon and put it on the blue cloth",
+        "length": 33
+      },
+      {
+        "family": "T1",
+        "episode_index": 33949,
+        "task": "place the spoon on top of the towel.",
+        "length": 25
+      },
+      {
+        "family": "T1",
+        "episode_index": 26330,
+        "task": "place the blue spoon on top of the purple towel",
+        "length": 34
+      },
+      {
+        "family": "T1",
+        "episode_index": 18213,
+        "task": "place the spoon on the cloth",
+        "length": 39
+      },
+      {
+        "family": "T1",
+        "episode_index": 52485,
+        "task": "put the blue spoon on top of the green cloth.",
+        "length": 26
+      },
+      {
+        "family": "T1",
+        "episode_index": 1182,
+        "task": "pick up the blue spoon and place it on the orange towel",
+        "length": 23
+      },
+      {
+        "family": "T1",
+        "episode_index": 13914,
+        "task": "place blue spoon on the orange cloth",
+        "length": 25
+      },
+      {
+        "family": "T1",
+        "episode_index": 44958,
+        "task": "put the red spoon on the purple cloth",
+        "length": 37
+      },
+      {
+        "family": "T1",
+        "episode_index": 46108,
+        "task": "pick up the spoon and put on the blue towel",
+        "length": 34
+      },
+      {
+        "family": "T1",
+        "episode_index": 36093,
+        "task": "put the red spoon on the left side of the orange cloth",
+        "length": 46
+      },
+      {
+        "family": "T1",
+        "episode_index": 8401,
+        "task": "pick up the red spoon on to of orange cloth and place it on its left",
+        "length": 33
+      },
+      {
+        "family": "T1",
+        "episode_index": 40997,
+        "task": "place the blue spoon on the orange cloth.",
+        "length": 24
+      },
+      {
+        "family": "T1",
+        "episode_index": 51588,
+        "task": "take brinjal on the yellow cloth and place it near blue spoon",
+        "length": 30
+      },
+      {
+        "family": "T1",
+        "episode_index": 49800,
+        "task": "put the spoon on top of the cloth",
+        "length": 22
+      },
+      {
+        "family": "T1",
+        "episode_index": 43553,
+        "task": "place green spoon on the yellow cloth",
+        "length": 35
+      },
+      {
+        "family": "T1",
+        "episode_index": 47307,
+        "task": "put the blue spoon on top of the green towel",
+        "length": 24
+      },
+      {
+        "family": "T1",
+        "episode_index": 24970,
+        "task": "pick up spoon and place it on top of the towel.",
+        "length": 30
+      },
+      {
+        "family": "T1",
+        "episode_index": 1948,
+        "task": "place the spoon below the green cloth with the banana on it.",
+        "length": 35
+      },
+      {
+        "family": "T1",
+        "episode_index": 50070,
+        "task": "place the red spoon on the orange towel",
+        "length": 23
+      },
+      {
+        "family": "T1",
+        "episode_index": 15984,
+        "task": "pick up the blue spoon and place it on the yellow cloth",
+        "length": 46
+      },
+      {
+        "family": "T1",
+        "episode_index": 19483,
+        "task": "place the yellow spoon on the blue cloth.",
+        "length": 30
+      },
+      {
+        "family": "T1",
+        "episode_index": 22012,
+        "task": "put the spoon on top of the blue cloth.",
+        "length": 30
+      },
+      {
+        "family": "T1",
+        "episode_index": 14429,
+        "task": "place the red spoon in front of the fish on the towel",
+        "length": 32
+      },
+      {
+        "family": "T1",
+        "episode_index": 14633,
+        "task": "put the blue cloth on the left side of the spoon",
+        "length": 71
+      },
+      {
+        "family": "T1",
+        "episode_index": 33220,
+        "task": "put the ladle spoon on top of the yellow cloth",
+        "length": 25
+      },
+      {
+        "family": "T1",
+        "episode_index": 28667,
+        "task": "place the red spoon on the left of the yellow cloth",
+        "length": 46
+      },
+      {
+        "family": "T1",
+        "episode_index": 25296,
+        "task": "move the spoon from the orange towel and place it on the table",
+        "length": 31
+      },
+      {
+        "family": "T1",
+        "episode_index": 27599,
+        "task": "pick up the spoon and place it on the left of the green cloth",
+        "length": 44
+      },
+      {
+        "family": "T1",
+        "episode_index": 52032,
+        "task": "place the spoon on the top of the blue cloth.",
+        "length": 42
+      },
+      {
+        "family": "T1",
+        "episode_index": 9968,
+        "task": "grab the yellow spoon and put it on top of the orange towel",
+        "length": 43
+      },
+      {
+        "family": "T1",
+        "episode_index": 44624,
+        "task": "place the blue spoon on the left side of blue cloth",
+        "length": 37
+      },
+      {
+        "family": "T1",
+        "episode_index": 24463,
+        "task": "take the yellow spoon and place it on top of the cloth",
+        "length": 40
+      },
+      {
+        "family": "T1",
+        "episode_index": 20032,
+        "task": "place red spoon on the green cloth",
+        "length": 46
+      },
+      {
+        "family": "T1",
+        "episode_index": 35767,
+        "task": "pick up the spoon and place it on the blue cloth",
+        "length": 34
+      },
+      {
+        "family": "T1",
+        "episode_index": 29903,
+        "task": "put the plastic spoon on the yellow cloth",
+        "length": 24
+      },
+      {
+        "family": "T1",
+        "episode_index": 47128,
+        "task": "place the spoon on the orange cloth",
+        "length": 46
+      },
+      {
+        "family": "T1",
+        "episode_index": 30360,
+        "task": "place the spoon on top of the blue cloth.",
+        "length": 25
+      },
+      {
+        "family": "T1",
+        "episode_index": 19701,
+        "task": "place the spoon on the blue towel.",
+        "length": 29
+      }
+    ],
+    "T2": [
+      {
+        "family": "T2",
+        "episode_index": 34747,
+        "task": "put the laddle in the basket",
+        "length": 56
+      },
+      {
+        "family": "T2",
+        "episode_index": 25912,
+        "task": "take the purple cloth out of the washing machine and put it in the white basket",
+        "length": 34
+      },
+      {
+        "family": "T2",
+        "episode_index": 7785,
+        "task": "take the green cloth from the washing machine and put it in the basket.",
+        "length": 27
+      },
+      {
+        "family": "T2",
+        "episode_index": 53148,
+        "task": "put a green cloth into the white basket",
+        "length": 25
+      },
+      {
+        "family": "T2",
+        "episode_index": 50414,
+        "task": "move the blue cloth into the white basket",
+        "length": 36
+      },
+      {
+        "family": "T2",
+        "episode_index": 50325,
+        "task": "pick and move blue object into brown basket on lower right burner of a cooker",
+        "length": 49
+      },
+      {
+        "family": "T2",
+        "episode_index": 718,
+        "task": "put the laundry in the basket",
+        "length": 46
+      },
+      {
+        "family": "T2",
+        "episode_index": 35630,
+        "task": "puts the orange cloth into the white basket",
+        "length": 24
+      },
+      {
+        "family": "T2",
+        "episode_index": 42319,
+        "task": "put the green towel in the basket",
+        "length": 34
+      },
+      {
+        "family": "T2",
+        "episode_index": 24409,
+        "task": "place the yellow towel in the white basket",
+        "length": 29
+      },
+      {
+        "family": "T2",
+        "episode_index": 29804,
+        "task": "take the green cloth and put it in the white basket",
+        "length": 46
+      },
+      {
+        "family": "T2",
+        "episode_index": 8097,
+        "task": "put the sushi in the silver basket",
+        "length": 43
+      },
+      {
+        "family": "T2",
+        "episode_index": 16657,
+        "task": "move something orange cloth in the basket",
+        "length": 34
+      },
+      {
+        "family": "T2",
+        "episode_index": 50944,
+        "task": "take the object from the stremer and put into the grey basket.",
+        "length": 56
+      },
+      {
+        "family": "T2",
+        "episode_index": 50168,
+        "task": "moved the glass jar into the yellow basket",
+        "length": 40
+      },
+      {
+        "family": "T2",
+        "episode_index": 14572,
+        "task": "take the blue cloth out from the machine and put it in the white basket",
+        "length": 38
+      },
+      {
+        "family": "T2",
+        "episode_index": 45199,
+        "task": "put the green cloth in the white basket",
+        "length": 37
+      },
+      {
+        "family": "T2",
+        "episode_index": 40874,
+        "task": "move the green doily into the basket",
+        "length": 31
+      },
+      {
+        "family": "T2",
+        "episode_index": 41265,
+        "task": "put the green towel in the white basket",
+        "length": 34
+      },
+      {
+        "family": "T2",
+        "episode_index": 23001,
+        "task": "take the yellow cloth out of the washing machine and put it in the white basket",
+        "length": 41
+      },
+      {
+        "family": "T2",
+        "episode_index": 12635,
+        "task": "take the blue cloth and put it in the white basket",
+        "length": 37
+      },
+      {
+        "family": "T2",
+        "episode_index": 46762,
+        "task": "put the yellow cloth in the basket",
+        "length": 46
+      },
+      {
+        "family": "T2",
+        "episode_index": 23402,
+        "task": "put the blue and white spatula into the yellow basket",
+        "length": 42
+      },
+      {
+        "family": "T2",
+        "episode_index": 30596,
+        "task": "take the plastic spatula and put it in the yellow basket",
+        "length": 41
+      },
+      {
+        "family": "T2",
+        "episode_index": 34167,
+        "task": "put the silver pot in the yellow basket",
+        "length": 41
+      },
+      {
+        "family": "T2",
+        "episode_index": 33299,
+        "task": "take out the green cloth inside the washer and put it in the white basket",
+        "length": 34
+      },
+      {
+        "family": "T2",
+        "episode_index": 27455,
+        "task": "put the blue cloth in the basket",
+        "length": 29
+      },
+      {
+        "family": "T2",
+        "episode_index": 8801,
+        "task": "put the purple cloth in the white basket",
+        "length": 35
+      },
+      {
+        "family": "T2",
+        "episode_index": 2363,
+        "task": "moved the blue spoon into the sliver basket",
+        "length": 35
+      },
+      {
+        "family": "T2",
+        "episode_index": 11322,
+        "task": "place the green towel in the white basket",
+        "length": 35
+      },
+      {
+        "family": "T2",
+        "episode_index": 28477,
+        "task": "remove the wooden spoon fried and put into the basket",
+        "length": 41
+      },
+      {
+        "family": "T2",
+        "episode_index": 34013,
+        "task": "put the orange towel in the white basket",
+        "length": 46
+      },
+      {
+        "family": "T2",
+        "episode_index": 33894,
+        "task": "move the objet in the basket",
+        "length": 50
+      },
+      {
+        "family": "T2",
+        "episode_index": 32297,
+        "task": "move the knife into the silver basket",
+        "length": 56
+      },
+      {
+        "family": "T2",
+        "episode_index": 45371,
+        "task": "put the orange cloth into the basket",
+        "length": 34
+      },
+      {
+        "family": "T2",
+        "episode_index": 2720,
+        "task": "put the blue cloth in the white basket",
+        "length": 31
+      },
+      {
+        "family": "T2",
+        "episode_index": 26080,
+        "task": "moved the blue spoon in the silver basket",
+        "length": 40
+      },
+      {
+        "family": "T2",
+        "episode_index": 43259,
+        "task": "put yellow cloth in basket",
+        "length": 32
+      },
+      {
+        "family": "T2",
+        "episode_index": 50467,
+        "task": "put the green cloth in the basket",
+        "length": 37
+      },
+      {
+        "family": "T2",
+        "episode_index": 303,
+        "task": "put the blue towel into the basket",
+        "length": 20
+      },
+      {
+        "family": "T2",
+        "episode_index": 23840,
+        "task": "put the orange container in the gray basket",
+        "length": 48
+      },
+      {
+        "family": "T2",
+        "episode_index": 30362,
+        "task": "pick the purple cloth out of the washing machine and put it in the white basket",
+        "length": 29
+      },
+      {
+        "family": "T2",
+        "episode_index": 49617,
+        "task": "put the knife from sink in the basket which is left side of the sink",
+        "length": 56
+      },
+      {
+        "family": "T2",
+        "episode_index": 2636,
+        "task": "get the blue cloth inside the washing machine and put it in the basket",
+        "length": 39
+      },
+      {
+        "family": "T2",
+        "episode_index": 483,
+        "task": "take the apple out of the sink and put it in the yellow basket",
+        "length": 46
+      },
+      {
+        "family": "T2",
+        "episode_index": 40027,
+        "task": "put the purple cloth in the basket",
+        "length": 30
+      },
+      {
+        "family": "T2",
+        "episode_index": 32007,
+        "task": "pick the yellow cloth from machine and place in the basket",
+        "length": 31
+      },
+      {
+        "family": "T2",
+        "episode_index": 49554,
+        "task": "put the red fork into the basket",
+        "length": 47
+      },
+      {
+        "family": "T2",
+        "episode_index": 30462,
+        "task": "grab the yellow cloth and put it in the basket on the left side",
+        "length": 28
+      },
+      {
+        "family": "T2",
+        "episode_index": 43066,
+        "task": "take the orange cloth from the washing machine and put it in the white basket",
+        "length": 32
+      },
+      {
+        "family": "T2",
+        "episode_index": 13827,
+        "task": "put the yellow cloth into the white basket",
+        "length": 35
+      },
+      {
+        "family": "T2",
+        "episode_index": 43972,
+        "task": "take the green cloth out of the dryer and into the white basket",
+        "length": 25
+      },
+      {
+        "family": "T2",
+        "episode_index": 41591,
+        "task": "move the yellow cloth in the white basket",
+        "length": 26
+      },
+      {
+        "family": "T2",
+        "episode_index": 10157,
+        "task": "put the yellow cloth in the white basket",
+        "length": 38
+      },
+      {
+        "family": "T2",
+        "episode_index": 3136,
+        "task": "put the sauce in the silver basket",
+        "length": 31
+      },
+      {
+        "family": "T2",
+        "episode_index": 15579,
+        "task": "\"take the apple out of the sink and put it in the yellow basket\"",
+        "length": 42
+      },
+      {
+        "family": "T2",
+        "episode_index": 35142,
+        "task": "put red bottle in the basket",
+        "length": 47
+      },
+      {
+        "family": "T2",
+        "episode_index": 21370,
+        "task": "take the blue cloth in the white basket and wipe the washing machine",
+        "length": 45
+      },
+      {
+        "family": "T2",
+        "episode_index": 31408,
+        "task": "take the cloth out the machine and put it in the basket",
+        "length": 35
+      },
+      {
+        "family": "T2",
+        "episode_index": 49070,
+        "task": "take the purple cloth out of the washing machine and put it in the white basket",
+        "length": 38
+      },
+      {
+        "family": "T2",
+        "episode_index": 15164,
+        "task": "put the green cloth in the white basket",
+        "length": 46
+      },
+      {
+        "family": "T2",
+        "episode_index": 51199,
+        "task": "put the green towel in the white basket",
+        "length": 36
+      },
+      {
+        "family": "T2",
+        "episode_index": 13423,
+        "task": "put the yellow cloth in the basket",
+        "length": 30
+      },
+      {
+        "family": "T2",
+        "episode_index": 21758,
+        "task": "put the silver pot in the yellow basket",
+        "length": 54
+      },
+      {
+        "family": "T2",
+        "episode_index": 45801,
+        "task": "put the blue cloth in the basket",
+        "length": 39
+      },
+      {
+        "family": "T2",
+        "episode_index": 42362,
+        "task": "put the purple cloth in the white basket",
+        "length": 35
+      },
+      {
+        "family": "T2",
+        "episode_index": 16034,
+        "task": "put the orange towel in the white basket",
+        "length": 43
+      },
+      {
+        "family": "T2",
+        "episode_index": 17008,
+        "task": "put the blue cloth in the white basket",
+        "length": 41
+      },
+      {
+        "family": "T2",
+        "episode_index": 39956,
+        "task": "put the green cloth in the basket",
+        "length": 41
+      },
+      {
+        "family": "T2",
+        "episode_index": 20870,
+        "task": "put the blue towel into the basket",
+        "length": 31
+      },
+      {
+        "family": "T2",
+        "episode_index": 39017,
+        "task": "put the yellow cloth in the white basket",
+        "length": 34
+      },
+      {
+        "family": "T2",
+        "episode_index": 32588,
+        "task": "\"take the apple out of the sink and put it in the yellow basket\"",
+        "length": 32
+      },
+      {
+        "family": "T2",
+        "episode_index": 4080,
+        "task": "put the yellow cloth in the basket",
+        "length": 41
+      },
+      {
+        "family": "T2",
+        "episode_index": 21690,
+        "task": "put the silver pot in the yellow basket",
+        "length": 50
+      },
+      {
+        "family": "T2",
+        "episode_index": 7460,
+        "task": "put the blue cloth in the basket",
+        "length": 39
+      },
+      {
+        "family": "T2",
+        "episode_index": 43871,
+        "task": "put the purple cloth in the white basket",
+        "length": 38
+      },
+      {
+        "family": "T2",
+        "episode_index": 34156,
+        "task": "put the green cloth in the basket",
+        "length": 28
+      },
+      {
+        "family": "T2",
+        "episode_index": 36655,
+        "task": "put the yellow cloth in the white basket",
+        "length": 28
+      },
+      {
+        "family": "T2",
+        "episode_index": 17417,
+        "task": "\"take the apple out of the sink and put it in the yellow basket\"",
+        "length": 23
+      },
+      {
+        "family": "T2",
+        "episode_index": 40526,
+        "task": "put the silver pot in the yellow basket",
+        "length": 47
+      },
+      {
+        "family": "T2",
+        "episode_index": 16824,
+        "task": "put the yellow cloth in the white basket",
+        "length": 35
+      },
+      {
+        "family": "T2",
+        "episode_index": 30163,
+        "task": "take the eggplant out of the pot and move it to the right of the fork.",
+        "length": 42
+      },
+      {
+        "family": "T2",
+        "episode_index": 29086,
+        "task": "put eggplant into pan",
+        "length": 20
+      },
+      {
+        "family": "T2",
+        "episode_index": 38280,
+        "task": "place eggplant at the bottom left corner",
+        "length": 30
+      },
+      {
+        "family": "T2",
+        "episode_index": 11094,
+        "task": "take the eggplant and put it inside the drawer",
+        "length": 46
+      },
+      {
+        "family": "T2",
+        "episode_index": 14713,
+        "task": "move the pot put on the eggplant",
+        "length": 35
+      },
+      {
+        "family": "T2",
+        "episode_index": 3610,
+        "task": "take the eggplant and put it between the two right bumers",
+        "length": 49
+      },
+      {
+        "family": "T2",
+        "episode_index": 24024,
+        "task": "place the eggplant between the pot and red fork",
+        "length": 31
+      },
+      {
+        "family": "T2",
+        "episode_index": 30995,
+        "task": "place the purple eggplant in the orange container.",
+        "length": 43
+      },
+      {
+        "family": "T2",
+        "episode_index": 24751,
+        "task": "place eggplant on bottom of green cloth.",
+        "length": 46
+      },
+      {
+        "family": "T2",
+        "episode_index": 13865,
+        "task": "put the eggplant in the pot and move the blue fork to the left side of the stove",
+        "length": 46
+      },
+      {
+        "family": "T2",
+        "episode_index": 42681,
+        "task": "move the eggplant from the pot to left side of the table.",
+        "length": 46
+      },
+      {
+        "family": "T2",
+        "episode_index": 16662,
+        "task": "cover the purple eggplant from right to left",
+        "length": 35
+      },
+      {
+        "family": "T2",
+        "episode_index": 45102,
+        "task": "put the eggplant in the middle of the spoon and carve",
+        "length": 38
+      },
+      {
+        "family": "T2",
+        "episode_index": 9964,
+        "task": "move the eggplant to the bottom-right corner of the counter.",
+        "length": 44
+      },
+      {
+        "family": "T2",
+        "episode_index": 30917,
+        "task": "put the eggplant inside the silver pot",
+        "length": 44
+      },
+      {
+        "family": "T2",
+        "episode_index": 39213,
+        "task": "place the eggplant in the saucepan",
+        "length": 30
+      },
+      {
+        "family": "T2",
+        "episode_index": 20539,
+        "task": "move the blue spoon to in front of and to the right of the purple eggplant.",
+        "length": 40
+      },
+      {
+        "family": "T2",
+        "episode_index": 30075,
+        "task": "move the spoon below the pot with the eggplant",
+        "length": 46
+      },
+      {
+        "family": "T2",
+        "episode_index": 52049,
+        "task": "put the eggplant inside the orange bowl",
+        "length": 41
+      }
+    ],
+    "T3": [
+      {
+        "family": "T3",
+        "episode_index": 29567,
+        "task": "put carrot on plate",
+        "length": 21
+      },
+      {
+        "family": "T3",
+        "episode_index": 21318,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 15112,
+        "task": "put carrot on plate",
+        "length": 25
+      },
+      {
+        "family": "T3",
+        "episode_index": 16062,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 40022,
+        "task": "put carrot on plate",
+        "length": 21
+      },
+      {
+        "family": "T3",
+        "episode_index": 27657,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 306,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 346,
+        "task": "put carrot on plate",
+        "length": 24
+      },
+      {
+        "family": "T3",
+        "episode_index": 784,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 1085,
+        "task": "put carrot on plate",
+        "length": 21
+      },
+      {
+        "family": "T3",
+        "episode_index": 1087,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 1088,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 1303,
+        "task": "put carrot on plate",
+        "length": 31
+      },
+      {
+        "family": "T3",
+        "episode_index": 2033,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 2110,
+        "task": "put carrot on plate",
+        "length": 26
+      },
+      {
+        "family": "T3",
+        "episode_index": 2963,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 3219,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 3273,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 3793,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 3834,
+        "task": "put carrot on plate",
+        "length": 21
+      },
+      {
+        "family": "T3",
+        "episode_index": 3898,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 3995,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 4202,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 4585,
+        "task": "put carrot on plate",
+        "length": 21
+      },
+      {
+        "family": "T3",
+        "episode_index": 4776,
+        "task": "put carrot on plate",
+        "length": 21
+      },
+      {
+        "family": "T3",
+        "episode_index": 4865,
+        "task": "put carrot on plate",
+        "length": 21
+      },
+      {
+        "family": "T3",
+        "episode_index": 5127,
+        "task": "put carrot on plate",
+        "length": 26
+      },
+      {
+        "family": "T3",
+        "episode_index": 5178,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 5292,
+        "task": "put carrot on plate",
+        "length": 21
+      },
+      {
+        "family": "T3",
+        "episode_index": 5353,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 5405,
+        "task": "put carrot on plate",
+        "length": 21
+      },
+      {
+        "family": "T3",
+        "episode_index": 5432,
+        "task": "put carrot on plate",
+        "length": 26
+      },
+      {
+        "family": "T3",
+        "episode_index": 5584,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 5700,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 5856,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 5857,
+        "task": "put carrot on plate",
+        "length": 21
+      },
+      {
+        "family": "T3",
+        "episode_index": 5971,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 6675,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 6769,
+        "task": "put carrot on plate",
+        "length": 21
+      },
+      {
+        "family": "T3",
+        "episode_index": 6788,
+        "task": "put carrot on plate",
+        "length": 26
+      },
+      {
+        "family": "T3",
+        "episode_index": 7083,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 7292,
+        "task": "put carrot on plate",
+        "length": 23
+      },
+      {
+        "family": "T3",
+        "episode_index": 7428,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 8248,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 8950,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 9024,
+        "task": "put carrot on plate",
+        "length": 21
+      },
+      {
+        "family": "T3",
+        "episode_index": 9291,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 9363,
+        "task": "put carrot on plate",
+        "length": 20
+      },
+      {
+        "family": "T3",
+        "episode_index": 9476,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 9848,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 9859,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 9988,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 10006,
+        "task": "put carrot on plate",
+        "length": 21
+      },
+      {
+        "family": "T3",
+        "episode_index": 10878,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 10903,
+        "task": "put carrot on plate",
+        "length": 21
+      },
+      {
+        "family": "T3",
+        "episode_index": 12119,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 12239,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 12526,
+        "task": "put carrot on plate",
+        "length": 21
+      },
+      {
+        "family": "T3",
+        "episode_index": 12641,
+        "task": "put carrot on plate",
+        "length": 26
+      },
+      {
+        "family": "T3",
+        "episode_index": 12874,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 12904,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 13501,
+        "task": "put carrot on plate",
+        "length": 23
+      },
+      {
+        "family": "T3",
+        "episode_index": 13667,
+        "task": "put carrot on plate",
+        "length": 26
+      },
+      {
+        "family": "T3",
+        "episode_index": 13787,
+        "task": "put carrot on plate",
+        "length": 20
+      },
+      {
+        "family": "T3",
+        "episode_index": 14087,
+        "task": "put carrot on plate",
+        "length": 21
+      },
+      {
+        "family": "T3",
+        "episode_index": 14091,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 14683,
+        "task": "put carrot on plate",
+        "length": 20
+      },
+      {
+        "family": "T3",
+        "episode_index": 15067,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 15156,
+        "task": "put carrot on plate",
+        "length": 26
+      },
+      {
+        "family": "T3",
+        "episode_index": 15296,
+        "task": "put carrot on plate",
+        "length": 20
+      },
+      {
+        "family": "T3",
+        "episode_index": 15384,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 15560,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 15778,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 15879,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 15919,
+        "task": "put carrot on plate",
+        "length": 24
+      },
+      {
+        "family": "T3",
+        "episode_index": 15936,
+        "task": "put carrot on plate",
+        "length": 25
+      },
+      {
+        "family": "T3",
+        "episode_index": 15968,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 16077,
+        "task": "put carrot on plate",
+        "length": 35
+      },
+      {
+        "family": "T3",
+        "episode_index": 16218,
+        "task": "put carrot on plate",
+        "length": 26
+      },
+      {
+        "family": "T3",
+        "episode_index": 16315,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 16330,
+        "task": "put carrot on plate",
+        "length": 26
+      },
+      {
+        "family": "T3",
+        "episode_index": 16358,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 16568,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 16599,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 16874,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 17243,
+        "task": "put carrot on plate",
+        "length": 21
+      },
+      {
+        "family": "T3",
+        "episode_index": 17651,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 17976,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 18016,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 18220,
+        "task": "put carrot on plate",
+        "length": 26
+      },
+      {
+        "family": "T3",
+        "episode_index": 18532,
+        "task": "put carrot on plate",
+        "length": 21
+      },
+      {
+        "family": "T3",
+        "episode_index": 18776,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 18850,
+        "task": "put carrot on plate",
+        "length": 26
+      },
+      {
+        "family": "T3",
+        "episode_index": 18921,
+        "task": "put carrot on plate",
+        "length": 21
+      },
+      {
+        "family": "T3",
+        "episode_index": 19044,
+        "task": "put carrot on plate",
+        "length": 21
+      },
+      {
+        "family": "T3",
+        "episode_index": 19157,
+        "task": "put carrot on plate",
+        "length": 21
+      },
+      {
+        "family": "T3",
+        "episode_index": 19168,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 19452,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 19625,
+        "task": "put carrot on plate",
+        "length": 36
+      },
+      {
+        "family": "T3",
+        "episode_index": 19733,
+        "task": "put carrot on plate",
+        "length": 36
+      }
+    ],
+    "T4": [
+      {
+        "family": "T4",
+        "episode_index": 25131,
+        "task": "put the green block on top of the yellow block",
+        "length": 32
+      },
+      {
+        "family": "T4",
+        "episode_index": 735,
+        "task": "put the green block on top of the yellow block",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 35309,
+        "task": "put the green block on top of the yellow block",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 20923,
+        "task": "put the green block on top of the yellow block",
+        "length": 33
+      },
+      {
+        "family": "T4",
+        "episode_index": 10827,
+        "task": "put the green block on top of the yellow block",
+        "length": 31
+      },
+      {
+        "family": "T4",
+        "episode_index": 16611,
+        "task": "put the green block on top of the yellow block",
+        "length": 32
+      },
+      {
+        "family": "T4",
+        "episode_index": 6731,
+        "task": "put the green block on top of the yellow block",
+        "length": 39
+      },
+      {
+        "family": "T4",
+        "episode_index": 19473,
+        "task": "put the green block on top of the yellow block",
+        "length": 35
+      },
+      {
+        "family": "T4",
+        "episode_index": 28061,
+        "task": "put the green block on top of the yellow block",
+        "length": 34
+      },
+      {
+        "family": "T4",
+        "episode_index": 30785,
+        "task": "put the green block on top of the yellow block",
+        "length": 36
+      },
+      {
+        "family": "T4",
+        "episode_index": 25444,
+        "task": "move the red rectangle on top of red cube",
+        "length": 43
+      },
+      {
+        "family": "T4",
+        "episode_index": 47840,
+        "task": "take the red arch off of the yellow rectangular block and put it on top of the rectangular block",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 43670,
+        "task": "put the cube on top of the yellow rectangular block",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 48249,
+        "task": "put the yellow cube on top of the green arch",
+        "length": 38
+      },
+      {
+        "family": "T4",
+        "episode_index": 40970,
+        "task": "move the yellow cube on top of the cylinder",
+        "length": 45
+      },
+      {
+        "family": "T4",
+        "episode_index": 28880,
+        "task": "put the green cube on top of the arch",
+        "length": 37
+      },
+      {
+        "family": "T4",
+        "episode_index": 9450,
+        "task": "place rectangle cuboid on top of another cuboid",
+        "length": 41
+      },
+      {
+        "family": "T4",
+        "episode_index": 47343,
+        "task": "put the blue block on top of the cube",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 7091,
+        "task": "put the block on top of the green cube",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 12596,
+        "task": "put the red cube on top of the yellow cube",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 3723,
+        "task": "pick up the green arch on top of the white cylinder and blue cube and put it on the table",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 36400,
+        "task": "put the double cylinder on top of the block",
+        "length": 41
+      },
+      {
+        "family": "T4",
+        "episode_index": 25197,
+        "task": "put the green cube on top of the red hexagon",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 46897,
+        "task": "put the wood cube on top of the wood rectangle",
+        "length": 38
+      },
+      {
+        "family": "T4",
+        "episode_index": 22190,
+        "task": "put the white block on top of the arch",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 24510,
+        "task": "place cube on top of yellow block",
+        "length": 40
+      },
+      {
+        "family": "T4",
+        "episode_index": 7501,
+        "task": "put the cube on top of the rectangular block",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 12705,
+        "task": "put the rectangular on top of the rectangular block next to it",
+        "length": 42
+      },
+      {
+        "family": "T4",
+        "episode_index": 24978,
+        "task": "put the long cube on top of the cube.",
+        "length": 37
+      },
+      {
+        "family": "T4",
+        "episode_index": 40601,
+        "task": "take the rectangular block and put it on top of the other rectangular block",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 15565,
+        "task": "put the blue cube on top of the tower",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 28494,
+        "task": "put the rectangle block on top of the leftmost cylinder",
+        "length": 43
+      },
+      {
+        "family": "T4",
+        "episode_index": 51083,
+        "task": "move the blue square on top of the rectangle block",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 7809,
+        "task": "put the blue block on top of the arch",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 35568,
+        "task": "remove the red hexagon from the top of the arch and put it on top of the yellow cube",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 10644,
+        "task": "move yellow cube from tower and place it on top of cylinder",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 46603,
+        "task": "place the red rectangular block on top of the arch",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 8008,
+        "task": "take the arch on top of the rectangular block",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 25189,
+        "task": "take the yellow block off of the green block and put it on top of the red hexagon",
+        "length": 45
+      },
+      {
+        "family": "T4",
+        "episode_index": 1231,
+        "task": "put the cylindrical stick on top of the cube",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 31479,
+        "task": "remove the cube from the arch and put it on top of the rectangular block",
+        "length": 43
+      },
+      {
+        "family": "T4",
+        "episode_index": 47010,
+        "task": "put the cylinder on top of the yellow cube",
+        "length": 45
+      },
+      {
+        "family": "T4",
+        "episode_index": 27372,
+        "task": "pick rectangle block from the tower and place it on top of two cube",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 33630,
+        "task": "put the green cube on top of the green arc",
+        "length": 45
+      },
+      {
+        "family": "T4",
+        "episode_index": 2499,
+        "task": "move the blue block on top of the uncolored cubes",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 29068,
+        "task": "remove the yellow cube from the green block and put it on top of the blue and red cubes",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 44666,
+        "task": "put the yellow cube on top of the green cube",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 7450,
+        "task": "put the yellow block on top of the stick",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 30274,
+        "task": "take the rectanble to put it on top of the red block",
+        "length": 39
+      },
+      {
+        "family": "T4",
+        "episode_index": 12254,
+        "task": "put the yellow cube on top of the yellow block",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 1360,
+        "task": "put the green rectangle block on top of the yellow rectangle block",
+        "length": 36
+      },
+      {
+        "family": "T4",
+        "episode_index": 50556,
+        "task": "move the cylinder on top of the red cube",
+        "length": 43
+      },
+      {
+        "family": "T4",
+        "episode_index": 40026,
+        "task": "place the white rectangular block on top of the arch",
+        "length": 45
+      },
+      {
+        "family": "T4",
+        "episode_index": 50720,
+        "task": "put a blue rectangular block on top of the white block",
+        "length": 43
+      },
+      {
+        "family": "T4",
+        "episode_index": 47957,
+        "task": "put the wedge block on top of the tower",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 16397,
+        "task": "put the rectangular block on top of the arc",
+        "length": 37
+      },
+      {
+        "family": "T4",
+        "episode_index": 42227,
+        "task": "take the brown cylinder and put it on top of the blue cube",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 31492,
+        "task": "put the red arch on top of the yellow rectangular block",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 35250,
+        "task": "remove the rectangular block off of the blue rectangular block and put it on top of the green cube",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 286,
+        "task": "put the cube on top of the cylinder",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 25079,
+        "task": "removed the t block and placed it on top of the hollow block",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 50842,
+        "task": "take the red cube and put it on top of the yellow cube",
+        "length": 43
+      },
+      {
+        "family": "T4",
+        "episode_index": 31144,
+        "task": "put the cube with a hole on top of the cylinder block",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 14451,
+        "task": "put the white rectangular block on top of the white rectangular block",
+        "length": 45
+      },
+      {
+        "family": "T4",
+        "episode_index": 4019,
+        "task": "put the blue cube on top of the plus",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 8269,
+        "task": "cup the red block on top of two the yellow arch",
+        "length": 33
+      },
+      {
+        "family": "T4",
+        "episode_index": 9809,
+        "task": "put the blue rectangle on top of the red cube",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 22458,
+        "task": "put the yellow block on top of the blue",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 50742,
+        "task": "put the red rectangular cuboid on top of the yellow cuboid",
+        "length": 41
+      },
+      {
+        "family": "T4",
+        "episode_index": 29489,
+        "task": "put yellow cube on top of of blue cube",
+        "length": 43
+      },
+      {
+        "family": "T4",
+        "episode_index": 12541,
+        "task": "put the brown object on top of cube on right",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 36734,
+        "task": "put the blue triangle on top of the green cube",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 47610,
+        "task": "move the rectangular block on top of the tower",
+        "length": 38
+      },
+      {
+        "family": "T4",
+        "episode_index": 15809,
+        "task": "take white rectangle on top of blue block and put down next to yellow cube",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 36339,
+        "task": "put the green cube on top of the plus",
+        "length": 36
+      },
+      {
+        "family": "T4",
+        "episode_index": 15196,
+        "task": "put the blue cube on top of the white cylinder",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 9387,
+        "task": "put the cylinder block on top of the red hexagon block",
+        "length": 39
+      },
+      {
+        "family": "T4",
+        "episode_index": 48847,
+        "task": "put the yellow triangle on top of the red cube",
+        "length": 35
+      },
+      {
+        "family": "T4",
+        "episode_index": 12746,
+        "task": "put the white block on top of the green cube",
+        "length": 30
+      },
+      {
+        "family": "T4",
+        "episode_index": 27762,
+        "task": "put the yellow cube on top of the red arch",
+        "length": 42
+      },
+      {
+        "family": "T4",
+        "episode_index": 25237,
+        "task": "put the green block on top of the blue block",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 50710,
+        "task": "remove the blue rectangular block on top of the green cube and place it on top of the cream arch",
+        "length": 41
+      },
+      {
+        "family": "T4",
+        "episode_index": 19645,
+        "task": "take the rectangular block and put it on top of the cube",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 8973,
+        "task": "put the red arch on top of the yellow block",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 17917,
+        "task": "take the rectangular block and place it on top of the cube and cylinder",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 19818,
+        "task": "put the parallelepiped on top of the cube",
+        "length": 40
+      },
+      {
+        "family": "T4",
+        "episode_index": 6105,
+        "task": "put the blue block on top of the red block",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 43584,
+        "task": "put the cube with a hole on top of the cube without a hole",
+        "length": 43
+      },
+      {
+        "family": "T4",
+        "episode_index": 681,
+        "task": "put the blue triangle on top of the yellow cube",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 45558,
+        "task": "put the yellow cube on top of the plus",
+        "length": 42
+      },
+      {
+        "family": "T4",
+        "episode_index": 3917,
+        "task": "put the red cube on top of rectangular block",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 14854,
+        "task": "put the red cube on top of the white cube",
+        "length": 43
+      },
+      {
+        "family": "T4",
+        "episode_index": 32299,
+        "task": "put the yellow rectangular block on top of the green and red cubes",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 29440,
+        "task": "put the green cube on top of the red block",
+        "length": 44
+      },
+      {
+        "family": "T4",
+        "episode_index": 24907,
+        "task": "put the scalene triangle on top of the green cube",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 15689,
+        "task": "remove the red cuboid on top of yellow cuboid and put it on top of the blue cube",
+        "length": 45
+      },
+      {
+        "family": "T4",
+        "episode_index": 19671,
+        "task": "put the bigger block with a hole on top of the pestle",
+        "length": 46
+      },
+      {
+        "family": "T4",
+        "episode_index": 10895,
+        "task": "take the cube and put it on top of the arch",
+        "length": 43
+      },
+      {
+        "family": "T4",
+        "episode_index": 16191,
+        "task": "move the rectangular block on top of two cube and put it on top of rectangular block on the right",
+        "length": 39
+      },
+      {
+        "family": "T4",
+        "episode_index": 48748,
+        "task": "put the blue block on top of the cube with a hole",
+        "length": 41
+      }
+    ]
+  }
+}

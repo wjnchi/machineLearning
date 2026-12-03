@@ -1,0 +1,58 @@
+{
+  "base_model": "IPEC-COMMUNITY/spatialvla-4b-224-sft-bridge",
+  "base_model_revision": "cfb5ff76f7545d07c134f33810d8bf4070b5d517",
+  "simpler_env_repo": "DelinQu/SimplerEnv-OpenVLA",
+  "simpler_env_commit": "ccfe3809766839a2fcfb7a3d3c9abff585189188",
+  "maniskill2_real2sim_commit": "cd45dd27dc6bb26d048cb6570cdab4e3f935cc37",
+  "dataset": {
+    "name": "IPEC-COMMUNITY/bridge_orig_lerobot (BridgeData V2)",
+    "revision": "main@0af471b288fa12ffc155360778ceb8e21585235f",
+    "license": "CC BY 4.0 (BridgeData V2) / Apache-2.0 (LeRobot conversion)",
+    "camera": "observation.images.image_0 (256x256)",
+    "num_episodes": 400,
+    "num_train_episodes": 360,
+    "num_val_episodes": 40,
+    "split_method": "90/10 split by whole trajectory (seed=0)",
+    "num_frames": 14633,
+    "num_train_frames": 13242,
+    "num_val_frames": 1391,
+    "normalization_key": "bridge_orig/1.0.0"
+  },
+  "lora": {
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "bias": "none",
+    "trainable_params": 23752704,
+    "total_params": 4051607435,
+    "trainable_ratio_pct": 0.5863
+  },
+  "optimization": {
+    "optimizer": "AdamW",
+    "lr": 0.0001,
+    "weight_decay": 0.0,
+    "grad_clip": 1.0,
+    "micro_batch_size": 1,
+    "grad_accum": 8,
+    "effective_batch_size": 8,
+    "max_steps": 2000,
+    "seed": 0,
+    "dtype": "bfloat16 (autocast)"
+  },
+  "final_checkpoint_rule": "adapter at fixed step 2000 (pre-registered, chosen before formal eval)",
+  "training_outcome": {
+    "final_train_loss": 0.084,
+    "final_val_loss": 0.0708,
+    "peak_gpu_memory_gb": 10.78,
+    "elapsed_seconds": 3827.8
+  }
+}

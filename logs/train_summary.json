@@ -1,0 +1,22 @@
+{
+  "base_model": "models/spatialvla-bridge",
+  "data": "data/bridge_train4",
+  "num_episodes": 400,
+  "num_train_episodes": 360,
+  "num_val_episodes": 40,
+  "num_samples": 14633,
+  "num_train_samples": 13242,
+  "steps": 2000,
+  "grad_accum": 8,
+  "effective_batch": 8,
+  "lr": 0.0001,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "trainable_params": 23752704,
+  "total_params": 4051607435,
+  "final_loss": 0.084,
+  "final_val_loss": 0.07076538781984709,
+  "peak_alloc_gb": 10.78,
+  "elapsed_s": 3827.8,
+  "final_rule": "adapter at fixed step 2000 (pre-registered, chosen before formal eval)"
+}

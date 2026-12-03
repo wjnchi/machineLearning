@@ -1,0 +1,3 @@
+scope,model,trainable_module,T1_success,T1_rate_pct,T2_success,T2_rate_pct,B_SimplerScore,delta_vs_base_pp
+B-Class Mandatory (10ep),Base,None (frozen pre-trained checkpoint),2/10,20.0,10/10,100.0,60.0,0.0
+B-Class Mandatory (10ep),Final,"LoRA (r=16, alpha=32, 23.75M params, 0.586%)",6/10,60.0,10/10,100.0,80.0,+20.0

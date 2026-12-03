@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+eval_outputs/
+*.safetensors
+*.bin
+*.pt
+*.tar.gz

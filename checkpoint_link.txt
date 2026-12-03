@@ -1,0 +1,46 @@
+# Final Checkpoint 下载与加载说明
+
+## 1. 下载链接（上传后填入有效公开链接）
+- 归档文件：`final_checkpoint_lora_b.tar.gz`（约 83.87 MB，已生成于服务器 `/home/wjn/spatialvla_pj/dist/final_checkpoint_lora_b.tar.gz`）
+- 公开下载链接：[请上传 final_checkpoint_lora_b.tar.gz 至 GitHub Releases / HuggingFace Hub / 公开网盘后在此替换为直链]
+- SHA-256 校验值：`c3915f80dba073503b49e44f34057eb0ae0abc93b8968d98f735120403c54cc1`
+
+## 2. 归档内容
+解压 `tar -xzf final_checkpoint_lora_b.tar.gz` 后得到目录 `final_checkpoint_lora_b/`：
+- `adapter_model.safetensors`（90.7 MB，LoRA 可训练权重，23,752,704 参数）
+- `adapter_config.json`（PEFT LoRA 配置：`r=16, lora_alpha=32, lora_dropout=0.05`，target_modules 覆盖 Gemma2 7 种线性层）
+- `train_summary.json`（训练汇总元数据与预注册 Final 选择规则）
+- `train_log.jsonl`（2,000 步完整训练与验证 loss 原始日志）
+- `README.md`（PEFT 自动生成的模型卡）
+
+## 3. 依赖的基础模型（必须匹配）
+- 基础模型：`IPEC-COMMUNITY/spatialvla-4b-224-sft-bridge`
+- Revision：`cfb5ff76f7545d07c134f33810d8bf4070b5d517`
+- 模型主页：https://huggingface.co/IPEC-COMMUNITY/spatialvla-4b-224-sft-bridge
+- 归一化统计量键：`bridge_orig/1.0.0`（随基础模型 `processor_config.json` 自带）
+
+## 4. 独立进程加载方式
+```python
+import torch
+from transformers import AutoModel, AutoProcessor
+from peft import PeftModel
+
+BASE = "IPEC-COMMUNITY/spatialvla-4b-224-sft-bridge"
+REV = "cfb5ff76f7545d07c134f33810d8bf4070b5d517"
+ADAPTER = "./final_checkpoint_lora_b"
+
+processor = AutoProcessor.from_pretrained(BASE, revision=REV, trust_remote_code=True)
+base = AutoModel.from_pretrained(BASE, revision=REV, torch_dtype=torch.bfloat16, trust_remote_code=True).eval().cuda()
+model = PeftModel.from_pretrained(base, ADAPTER).eval()
+```
+
+使用评测脚本直接加载：
+```bash
+python evaluate.py \
+  --model IPEC-COMMUNITY/spatialvla-4b-224-sft-bridge \
+  --adapter ./final_checkpoint_lora_b \
+  --label final \
+  --tasks widowx_spoon_on_towel,widowx_put_eggplant_in_basket \
+  --eval-config configs/eval_config_b.json \
+  --output-dir eval_outputs/eval_final
+```
