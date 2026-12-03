@@ -1,8 +1,10 @@
 # Final Checkpoint 下载与加载说明
 
-## 1. 下载链接（上传后填入有效公开链接）
-- 归档文件：`final_checkpoint_lora_b.tar.gz`（约 83.87 MB，已生成于服务器 `/home/wjn/spatialvla_pj/dist/final_checkpoint_lora_b.tar.gz`）
-- 公开下载链接：[请上传 final_checkpoint_lora_b.tar.gz 至 GitHub Releases / HuggingFace Hub / 公开网盘后在此替换为直链]
+## 1. 下载链接
+- 归档文件：`final_checkpoint_lora_b.tar.gz`（约 83.87 MB）
+- 公开 Release 页面：https://github.com/wjnchi/machineLearning/releases/tag/v1.0-final-lora
+- 归档直链（发布 `v1.0-final-lora` Release 并上传 `final_checkpoint_lora_b.tar.gz` 后生效）：
+  https://github.com/wjnchi/machineLearning/releases/download/v1.0-final-lora/final_checkpoint_lora_b.tar.gz
 - SHA-256 校验值：`c3915f80dba073503b49e44f34057eb0ae0abc93b8968d98f735120403c54cc1`
 
 ## 2. 归档内容
